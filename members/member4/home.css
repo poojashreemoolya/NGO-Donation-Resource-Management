@@ -1,0 +1,180 @@
+
+/* General Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background-color: #245c48;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #173f32;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #f4d58d;
+}
+
+/* Welcome Section */
+.hero {
+    background: linear-gradient(135deg, #dceee3, #f8f3df);
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 320px;
+}
+
+.hero h2 {
+    color: #245c48;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Discover More Button */
+.btn {
+    display: inline-block;
+    background-color: #245c48;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #173f32;
+}
+
+/* Common Sections */
+.section {
+    padding: 55px 30px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #245c48;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    max-width: 850px;
+    margin: 10px auto;
+    font-size: 17px;
+}
+
+/* Service Cards */
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #245c48;
+    margin-bottom: 12px;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #e6f0e9;
+}
+
+/* Footer */
+.footer {
+    background-color: #173f32;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 40px 18px;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

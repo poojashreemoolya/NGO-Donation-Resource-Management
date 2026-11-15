@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NGO Reports</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <style>
+        .report-summary {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .report-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .report-box h3 {
+            color: #246b45;
+            margin-bottom: 15px;
+        }
+
+        .report-box p {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .report-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 20px;
+        }
+
+        .report-table th,
+        .report-table td {
+            padding: 14px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        .report-table th {
+            background: #246b45;
+            color: white;
+        }
+
+        .report-table tr:nth-child(even) {
+            background: #f2f7f3;
+        }
+
+        .note {
+            margin-top: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .report-summary {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Shree Mathaa Lakshani Shaathidhaama Vriddashrama</h1>
+        <p>Admin Reports</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="../../dashboard.html">Dashboard</a>
+        <a href="reports.html">Reports</a>
+    </nav>
+
+    <main class="container">
+
+        <h2>NGO Summary Reports</h2>
+
+        <div class="report-summary">
+
+            <div class="report-box">
+                <h3>Total Donations</h3>
+                <p>0</p>
+            </div>
+
+            <div class="report-box">
+                <h3>Total Resources</h3>
+                <p>0</p>
+            </div>
+
+            <div class="report-box">
+                <h3>Total Volunteers</h3>
+                <p>0</p>
+            </div>
+
+            <div class="report-box">
+                <h3>Total Beneficiaries</h3>
+                <p>0</p>
+            </div>
+
+        </div>
+
+        <section class="reports">
+
+            <h2>Project Summary</h2>
+
+            <table class="report-table">
+
+                <tr>
+                    <th>Category</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Donations</td>
+                    <td>0</td>
+                    <td>No records yet</td>
+                </tr>
+
+                <tr>
+                    <td>Resources</td>
+                    <td>0</td>
+                    <td>No records yet</td>
+                </tr>
+
+                <tr>
+                    <td>Volunteers</td>
+                    <td>0</td>
+                    <td>No registrations yet</td>
+                </tr>
+
+                <tr>
+                    <td>Beneficiaries</td>
+                    <td>0</td>
+                    <td>No registrations yet</td>
+                </tr>
+
+            </table>
+
+            <p class="note">
+                Note: Report figures will be updated when actual project data is entered into the system.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Shree Mathaa Lakshani Shaathidhaama Vriddashrama</p>
+    </footer>
+
+</body>
+</html>
