@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Management</title>
+    <link rel="stylesheet" href="member3.css">
+</head>
+<body data-page="volunteers">
+
+<header>
+    <h1>NGO Management System</h1>
+    <p>Volunteer Management</p>
+</header>
+
+<nav>
+    <a href="/dashboard.html">Dashboard</a>
+    <a href="/members/member%203/volunteers.html">Volunteers</a>
+    <a href="/members/member%203/beneficiaries.html">Beneficiaries</a>
+    <a href="/members/member%203/activities.html">Activities</a>
+    <a href="/members/member%203/requests.html">Requests</a>
+</nav>
+
+<main class="container">
+    <section class="panel">
+        <h2>Register Volunteer</h2>
+
+        <form id="recordForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input name="email" type="email">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input name="phone" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Address</label>
+                    <textarea name="address"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Skills</label>
+                    <input name="skills" placeholder="Teaching, medical, cooking...">
+                </div>
+
+                <div class="form-group">
+                    <label>Availability</label>
+                    <select name="availability">
+                        <option value="">Select availability</option>
+                        <option>Weekdays</option>
+                        <option>Weekends</option>
+                        <option>Evenings</option>
+                        <option>Flexible</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="submitButton" type="submit">Save Volunteer</button>
+                <button id="cancelButton" type="button" class="secondary" hidden>Cancel Edit</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Volunteer Records</h2>
+        <input id="searchInput" class="search-box" placeholder="Search volunteers...">
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Skills</th>
+                        <th>Availability</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="recordTableBody"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>NGO Donation and Resource Management System</footer>
+<script src="member3.js"></script>
+</body>
+</html>
