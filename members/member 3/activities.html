@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Management</title>
+    <link rel="stylesheet" href="member3.css">
+</head>
+<body data-page="activities">
+
+<header>
+    <h1>NGO Management System</h1>
+    <p>Activity Management</p>
+</header>
+
+<nav>
+    <a href="/dashboard.html">Dashboard</a>
+    <a href="/members/member%203/volunteers.html">Volunteers</a>
+    <a href="/members/member%203/beneficiaries.html">Beneficiaries</a>
+    <a href="/members/member%203/activities.html">Activities</a>
+    <a href="/members/member%203/requests.html">Requests</a>
+</nav>
+
+<main class="container">
+    <section class="panel">
+        <h2>Add NGO Activity</h2>
+
+        <form id="recordForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Activity Name *</label>
+                    <input name="title" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Activity Date *</label>
+                    <input name="date" type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Location</label>
+                    <input name="location">
+                </div>
+
+                <div class="form-group">
+                    <label>Status</label>
+                    <select name="status">
+                        <option>Planned</option>
+                        <option>Ongoing</option>
+                        <option>Completed</option>
+                        <option>Cancelled</option>
+                    </select>
+                </div>
+
+                <div class="form-group full">
+                    <label>Description</label>
+                    <textarea name="description"></textarea>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="submitButton" type="submit">Save Activity</button>
+                <button id="cancelButton" type="button" class="secondary" hidden>Cancel Edit</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Activity Records</h2>
+        <input id="searchInput" class="search-box" placeholder="Search activities...">
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Activity</th>
+                        <th>Date</th>
+                        <th>Location</th>
+                        <th>Description</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="recordTableBody"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>NGO Donation and Resource Management System</footer>
+<script src="member3.js"></script>
+</body>
+</html>
