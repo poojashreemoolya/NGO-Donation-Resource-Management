@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Dashboard</title>
+    <link rel="stylesheet" href="donations.css">
+</head>
+
+<body class="dashboard-page"></body>
+
+    <header>
+        <h1>Shrimatha Lakshaani Vridhashrama</h1>
+        <h2>Donation Management Dashboard</h2>
+    </header>
+
+    <nav class="dashboard-nav">
+        <a href="donationdashboard.html">Dashboard</a>
+        <a href="donors.html">Donors</a>
+        <a href="donations.html">Record Donation</a>
+        <a href="donationhistory.html">Donation History</a>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <h2>Donation Overview</h2>
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <h3>Total Donors</h3>
+                <p id="totalDonors">0</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Monetary Collection</h3>
+                <p id="totalAmount">₹0.00</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Monetary Donations</h3>
+                <p id="monetaryCount">0</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Physical Donations</h3>
+                <p id="physicalCount">0</p>
+            </div>
+
+        </div>
+
+        <h2>Recent Donations</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Receipt No.</th>
+                        <th>Donor</th>
+                        <th>Type</th>
+                        <th>Details</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="recentDonationsBody">
+                    <tr>
+                        <td colspan="5">Loading donations...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p id="dashboardMessage"></p>
+
+    </main>
+
+    <script src="donations.js"></script>
+
+</body>
+</html>
+

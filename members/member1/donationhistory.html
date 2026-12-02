@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation History | Shrimatha Lakshaani Vridhashrama</title>
+    <link rel="stylesheet" href="donations.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div>
+            <h1>Donation History</h1>
+            <p>Shrimatha Lakshaani Vridhashrama</p>
+        </div>
+        <a href="donations.html" class="back-link">Record Donation</a>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h2>All Donation Records</h2>
+            <p>View and search all monetary and physical donations received.</p>
+        </section>
+
+        <section class="content-card">
+            <div class="history-controls">
+                <input
+                    type="text"
+                    id="searchDonation"
+                    placeholder="Search by donor or receipt number..."
+                >
+
+                <select id="filterDonationType">
+                    <option value="All">All Donations</option>
+                    <option value="Monetary">Monetary</option>
+                    <option value="Physical">Physical</option>
+                </select>
+            </div>
+
+            <p id="historyCount">Loading donations...</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Receipt No.</th>
+                            <th>Donor</th>
+                            <th>Type</th>
+                            <th>Donation Details</th>
+                            <th>Date</th>
+                            <th>Notes</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="donationHistoryBody">
+                        <tr>
+                            <td colspan="7">Loading donation records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shrimatha Lakshaani Vridhashrama | Donation Management</p>
+    </footer>
+
+    <script src="donations.js"></script>
+</body>
+</html>

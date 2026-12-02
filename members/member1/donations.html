@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Management | Shrimatha Lakshaani Vridhashrama</title>
+    <link rel="stylesheet" href="donations.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div>
+            <h1>Donation Management</h1>
+            <p>Shrimatha Lakshaani Vridhashrama</p>
+        </div>
+        <a href="donors.html" class="back-link">Manage Donors</a>
+        <a href="donationhistory.html" class="back-link">Donation History</a>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h2>Record a Donation</h2>
+            <p>Record monetary and physical contributions received by the ashrama.</p>
+        </section>
+
+        <section class="content-card">
+            <h3>Donation Details</h3>
+
+            <form id="donationForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+                        <label for="donor_id">Select Donor *</label>
+                        <select id="donor_id" name="donor_id" required>
+                            <option value="">Loading donors...</option>
+                        </select>
+                        <small>Donor not registered?
+                            <a href="donors.html">Register a donor</a>
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donation_type">Donation Type *</label>
+                        <select id="donation_type" name="donation_type" required>
+                            <option value="Monetary">Monetary Donation</option>
+                            <option value="Physical">Physical Donation</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donation_date">Donation Date *</label>
+                        <input type="date" id="donation_date"
+                               name="donation_date" required>
+                    </div>
+
+                </div>
+
+                <!-- Monetary donation fields -->
+                <div id="monetaryFields" class="donation-fields">
+                    <h4>Monetary Donation Information</h4>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="amount">Amount (₹) *</label>
+                            <input type="number" id="amount" name="amount"
+                                   min="0.01" step="0.01"
+                                   placeholder="Enter amount">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="payment_method">Payment Method *</label>
+                            <select id="payment_method" name="payment_method">
+                                <option value="">Select payment method</option>
+                                <option value="Cash">Cash</option>
+                                <option value="UPI">UPI</option>
+                                <option value="Bank Transfer">Bank Transfer</option>
+                                <option value="Cheque">Cheque</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Physical donation fields -->
+                <div id="physicalFields" class="donation-fields" hidden>
+                    <h4>Physical Donation Information</h4>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="category">Category *</label>
+                            <select id="category" name="category">
+                                <option value="">Select category</option>
+                                <option value="Food">Food</option>
+                                <option value="Clothing">Clothing</option>
+                                <option value="Medicine">Medicine</option>
+                                <option value="Education">Education</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="item_name">Item Name *</label>
+                            <input type="text" id="item_name" name="item_name"
+                                   placeholder="e.g. Rice, blankets, books">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantity">Quantity *</label>
+                            <input type="number" id="quantity" name="quantity"
+                                   min="0.01" step="0.01"
+                                   placeholder="Enter quantity">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="unit">Unit *</label>
+                            <input type="text" id="unit" name="unit"
+                                   placeholder="e.g. kg, pieces, packets">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group notes-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" rows="3"
+                              placeholder="Enter any additional information"></textarea>
+                </div>
+
+                <button type="submit" class="primary-btn" id="donationSubmitBtn">
+                    Record Donation
+                </button>
+
+                <p id="donationMessage" class="message" role="status"></p>
+
+            </form>
+        </section>
+
+        <section class="content-card" id="receiptSection" hidden>
+            <h3>Donation Recorded Successfully</h3>
+            <p id="receiptNumber"></p>
+            <p id="receiptDetails"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shrimatha Lakshaani Vridhashrama | Donation Management</p>
+    </footer>
+
+    <script src="donations.js"></script>
+</body>
+</html>

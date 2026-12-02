@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Management | Shrimatha Lakshaani Vridhashrama</title>
+    <link rel="stylesheet" href="donations.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div>
+            <h1>Donor Management</h1>
+            <p>Shrimatha Lakshaani Vridhashrama</p>
+        </div>
+        <a href="../../index.html" class="back-link">Back to Home</a>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h2>Manage Donors</h2>
+            <p>Register and maintain information about individuals and organizations supporting the ashrama.</p>
+        </section>
+
+        <section class="content-card">
+            <h3>Register New Donor</h3>
+
+            <form id="donorForm">
+                <input type="hidden" id="donor_id" name="id">
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="donor_name">Donor Name *</label>
+                        <input type="text" id="donor_name" name="donor_name"
+                               placeholder="Enter donor name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donor_type">Donor Type *</label>
+                        <select id="donor_type" name="donor_type" required>
+                            <option value="Individual">Individual</option>
+                            <option value="Organization">Organization</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter email address">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address"
+                                  placeholder="Enter donor address" rows="3"></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn" id="submitBtn">
+                    Register Donor
+                </button>
+                <button type="button" id="cancelEditBtn" class="secondary-btn" hidden>
+    Cancel Edit
+</button>
+
+                <p id="formMessage" class="message" role="status"></p>
+            </form>
+        </section>
+
+        <section class="content-card">
+            <div class="section-header">
+                <div>
+                    <h3>Registered Donors</h3>
+                    <p>List of all donors registered with the ashrama.</p>
+                </div>
+
+                <input type="search" id="searchDonor"
+                       placeholder="Search by name or phone..."
+                       aria-label="Search donors">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Donor Name</th>
+                            <th>Donor Type</th>
+                            <th>Phone</th>
+                            <th>Email</th>
+                            <th>Address</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="donorTableBody">
+                        <tr>
+                            <td colspan="6">Loading donors...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="donorCount" class="donor-count"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shrimatha Lakshaani Vridhashrama | Donor Management</p>
+    </footer>
+
+    <script src="donations.js"></script>
+</body>
+</html>
